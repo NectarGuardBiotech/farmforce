@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>NG CRM</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#2c7a33">
+<meta name="theme-color" content="#0f3316">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="NG CRM">
@@ -15,16 +15,16 @@
 <style>
   html,body{margin:0;height:100%;background:#143d1b;font-family:Inter,system-ui,sans-serif}
   #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
-    color:#fff;background:linear-gradient(135deg,#143d1b,#46a04b)}
-  #splash .tile{background:#fff;border-radius:28px;padding:22px 26px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
-  #splash img{display:block;width:min(64vw,260px);height:auto}
-  #splash h1{margin:20px 0 0;font-size:22px;letter-spacing:2px;font-weight:700}
-  #splash p{margin:16px 24px 0;font-size:15px;letter-spacing:.3px;text-align:center}
-  #splash button{margin-top:18px;background:#fff;color:#2c7a33;border:0;border-radius:10px;padding:10px 20px;font-size:15px;display:none}
+    color:#f6f1e2;background:radial-gradient(circle at 50% 38%,#1d5a29 0,#0f3316 45%,#061c0b 100%)}
+  #splash img{display:block;width:112px;height:112px;border-radius:26px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+  #splash h1{margin:26px 0 0;font-size:26px;letter-spacing:7px;font-weight:600;padding-left:7px}
+  #splash .sub{margin:8px 0 0;font-size:11px;letter-spacing:4px;color:#d4aa60;text-transform:uppercase;padding-left:4px}
+  #splash p{margin:30px 24px 0;font-size:14px;letter-spacing:.3px;text-align:center;opacity:.75}
+  #splash button{margin-top:18px;background:#f6f1e2;color:#0f3316;border:0;border-radius:10px;padding:10px 20px;font-size:15px;display:none}
 </style>
 </head>
 <body>
-<div id="splash"><div class="tile"><img src="logo-lockup.png" alt="NectarGuard"></div><h1>NG CRM</h1><p id="msg">Opening NG CRM…</p><button id="retry" onclick="location.reload()">Try again</button></div>
+<div id="splash"><img src="icon-192.png" alt="NectarGuard"><h1>NG CRM</h1><div class="sub">NectarGuard Biotech</div><p id="msg">Opening NG CRM…</p><button id="retry" onclick="location.reload()">Try again</button></div>
 <script>
 (function(){
   // NectarGuard Farm Force app shell. Screens and data both come live from the CRM; nothing is stored here.
@@ -55,7 +55,7 @@
     }
     window.google = {script:{run: mk({})}};
   }
-  var HEAD = '<title>NG CRM</title><meta name="theme-color" content="#2c7a33">' +
+  var HEAD = '<title>NG CRM</title><meta name="theme-color" content="#0f3316">' +
     '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon-32.png">' +
     '<link rel="apple-touch-icon" href="apple-touch-icon.png">' +
     '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +

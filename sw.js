@@ -1,6 +1,6 @@
-const CACHE = 'ngff-v6';
+const CACHE = 'ngff-v7';
 const SHELL = ['./', './index.html', './offline.html', './manifest.webmanifest',
-  './icon-192.png', './icon-512.png', './logo-lockup.png', './apple-touch-icon.png'];
+  './icon-192.png', './icon-512.png', './maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
