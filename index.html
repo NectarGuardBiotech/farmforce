@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>NG CRM</title>
+<title>Farm Force</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#052e1c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="NG CRM">
+<meta name="apple-mobile-web-app-title" content="Farm Force">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon-32.png">
@@ -17,14 +17,14 @@
   #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
     color:#f6f1e2;background:radial-gradient(circle at 50% 36%,#13613f 0,#083a25 40%,#02140d 100%)}
   #splash img{display:block;width:120px;height:120px;border-radius:27px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
-  #splash h1{margin:26px 0 0;font-size:26px;letter-spacing:7px;font-weight:600;padding-left:7px}
+  #splash h1{margin:26px 0 0;font-size:26px;letter-spacing:5px;font-weight:600;padding-left:5px;text-transform:uppercase}
   #splash .sub{margin:8px 0 0;font-size:11px;letter-spacing:4px;color:#d4aa60;text-transform:uppercase;padding-left:4px}
   #splash p{margin:30px 24px 0;font-size:14px;letter-spacing:.3px;text-align:center;opacity:.75}
   #splash button{margin-top:18px;background:#f6f1e2;color:#052e1c;border:0;border-radius:10px;padding:10px 20px;font-size:15px;display:none}
 </style>
 </head>
 <body>
-<div id="splash"><img src="icon-192.png" alt="NectarGuard"><h1>NG CRM</h1><div class="sub">NectarGuard Biotech</div><p id="msg">Opening NG CRM…</p><button id="retry" onclick="location.reload()">Try again</button></div>
+<div id="splash"><img src="icon-192.png" alt="NectarGuard"><h1>Farm Force</h1><div class="sub">NectarGuard Biotech</div><p id="msg">Opening Farm Force…</p><button id="retry" onclick="location.reload()">Try again</button></div>
 <script>
 (function(){
   // NectarGuard Farm Force app shell. Screens and data both come live from the CRM; nothing is stored here.
@@ -55,11 +55,11 @@
     }
     window.google = {script:{run: mk({})}};
   }
-  var HEAD = '<title>NG CRM</title><meta name="theme-color" content="#052e1c">' +
+  var HEAD = '<title>Farm Force</title><meta name="theme-color" content="#052e1c">' +
     '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon-32.png">' +
     '<link rel="apple-touch-icon" href="apple-touch-icon.png">' +
     '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
-    '<meta name="apple-mobile-web-app-title" content="NG CRM"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">' +
+    '<meta name="apple-mobile-web-app-title" content="Farm Force"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">' +
     '<script>(' + shim.toString() + ')(' + JSON.stringify(API) + ');<\/script>';
 
   function fixVp(){

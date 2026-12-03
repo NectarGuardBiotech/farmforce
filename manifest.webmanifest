@@ -1,7 +1,7 @@
 {
-  "name": "NectarGuard NG CRM",
-  "short_name": "NG CRM",
-  "description": "NectarGuard Biotech CRM - leads, sales, orders and operations",
+  "name": "NectarGuard Farm Force",
+  "short_name": "Farm Force",
+  "description": "NectarGuard Biotech Farm Force - leads, sales, orders and operations",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
